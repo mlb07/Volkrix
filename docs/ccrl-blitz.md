@@ -23,7 +23,7 @@ throughout.
 [CCRL Blitz testing conditions](https://computerchess.org.uk/404/about.html)
 
 The release workflow creates checksum-verified Windows x86-64, Linux x86-64,
-and macOS arm64 candidate archives on pushes to `codex/full-revamp`. The Linux
+and macOS arm64 candidate archives on pushes to `full-revamp`. The Linux
 candidate archive also includes the interleaved x86-64 search benchmark against
 the published v0.2.3 branch tip `7257bc9` and the cached-versus-fresh NNUE profile.
 The same workflow runs a 20-game native

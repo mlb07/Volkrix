@@ -6,7 +6,7 @@ on:
       - published
   push:
     branches:
-      - codex/full-revamp
+      - full-revamp
 
 permissions:
   contents: read
