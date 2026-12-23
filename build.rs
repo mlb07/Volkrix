@@ -1,5 +1,6 @@
 use sha2::{Digest, Sha256};
 
+#[path = "tools/build_support.rs"]
 mod build_support;
 
 fn main() {

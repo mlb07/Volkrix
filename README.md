@@ -25,7 +25,7 @@ neural network to be trained first.
 
 These features describe the implementation, not an Elo claim. Search changes are
 promoted through paired games and confidence-aware match reports; see
-[`benches/README.md`](benches/README.md) and
+[`docs/benchmarks.md`](docs/benchmarks.md) and
 [`docs/strength-testing.md`](docs/strength-testing.md), including the deployable
 [`OpenBench and external calibration lab`](docs/openbench.md).
 
@@ -218,9 +218,8 @@ src/core/              board state, rules, move generation, SEE, perft
 src/search/            search, evaluation, TT, SMP, NNUE, tablebases
 src/uci/               protocol parser and asynchronous stdio runtime
 tools/volkrix-nnue/    corpus, training, packing, tuning, and match tools
-trainer/               pinned Bullet training support
+tools/trainer/         pinned Bullet training support
 tests/                 integration, protocol, perft, and regression tests
-benches/               performance and strength-testing guidance
 docs/                  architecture and development documentation
 vendor/fathom/         pinned Fathom source and upstream license
 ```

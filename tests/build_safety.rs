@@ -1,4 +1,4 @@
-#[path = "../build_support.rs"]
+#[path = "../tools/build_support.rs"]
 mod build_support;
 
 use std::path::Path;
