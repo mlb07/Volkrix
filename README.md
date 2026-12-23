@@ -79,9 +79,7 @@ Publishing a GitHub Release triggers `.github/workflows/release.yml`, which buil
 
 ```
 src/        engine core (board, movegen, search, eval, UCI)
-tools/      offline tooling, including the NNUE packer
-trainer/    NNUE training pipeline
-benches/    Criterion benches
+tools/      offline tooling, including the NNUE packer and training folders
 tests/      integration and perft tests
 docs/       design notes
 ```
